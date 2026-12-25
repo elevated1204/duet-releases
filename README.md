@@ -136,6 +136,7 @@ Beta versions get new features first and may have more bugs. To join, turn on **
 **In the 0.4.0 beta now:**
 
 - **Auto:** Duet decides who answers. One model reads your message first and answers simple questions alone. For a bigger decision it starts a debate, and it splits a large job between several models. A line under your message says what it chose, and you can overrule it. Turn it on with the **Auto** key beside the models, or press Ctrl+Shift+D.
+- **Branch a chat:** try another direction without losing the first one. **Branch**, under any finished reply, starts a new chat with everything up to that reply. The original stays as it was.
 - **Chat groups:** sort your chats into groups you name yourself. The rest are listed by date, and pinned chats stay on top. Right-click a chat to move it to a group, or drag it there. On your phone, use the **⋯** button.
 - **A shorter main bar:** the panels you open less often are under **More**. Pin the ones you want to keep on the bar.
 - **Going back from a bad update:** if a new version can't start twice in a row, Duet offers the version before it. You can also go back yourself in **Settings → Updates**. Your chats and settings stay.
