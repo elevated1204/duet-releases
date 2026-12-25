@@ -125,6 +125,8 @@ Duet keeps itself up to date. You can turn that off in **Settings → Updates**.
 - **Read aloud**, your own colour for each model, and a Status page for everything Duet runs
 - **Strata:** a new engine for local models that Duet can install for you. It replaces Ollama: if your model came from there, Duet helps you pick a new one
 
+**0.3.1** fixes one bug: opening Duet while it was already open closed it. Now the open window comes forward.
+
 Every version's changes are on the [releases page](https://github.com/elevated1204/duet-releases/releases).
 
 ### Try new features early
