@@ -129,7 +129,12 @@ Every version's changes are on the [releases page](https://github.com/elevated12
 
 ### Try new features early
 
-Beta versions get new features first and may have more bugs. To join, turn on **Settings → Updates → Get beta updates**. It also shows GitHub Copilot, which hasn't been tested with a live plan yet. If you turn it off again, you keep your beta until the next regular version.
+Beta versions get new features first and may have more bugs. To join, turn on **Settings → Updates → Get beta updates**. If you turn it off again, you keep your beta until the next regular version.
+
+**In the 0.4.0 beta now:**
+
+- **Auto:** Duet decides who answers. One model reads your message first and answers simple questions alone. For a bigger decision it starts a debate, and it splits a large job between several models. A line under your message says what it chose, and you can overrule it. Turn it on with the **Auto** key beside the models, or press Ctrl+Shift+D.
+- **GitHub Copilot** as an extra model. It hasn't been tested with a live plan yet.
 
 ## Privacy and safety
 
