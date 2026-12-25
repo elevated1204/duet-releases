@@ -8,7 +8,7 @@
 <a href="https://github.com/elevated1204/duet-releases/releases/latest"><b>Download for Windows</b></a> ·
 <a href="#install">Install</a> ·
 <a href="#what-it-can-do">What it can do</a> ·
-<a href="#try-the-beta">Try the beta</a> ·
+<a href="#new-in-030">New in 0.3.0</a> ·
 <a href="https://github.com/elevated1204/duet-releases/issues">Report a bug</a>
 </p>
 
@@ -16,7 +16,7 @@
 
 Duet is a free Windows desktop app. It works through the AI apps you already sign in to, so it uses the plans you already pay for. ChatGPT and Grok can use an API key instead. You only need one model to start.
 
-*Screenshots show the 0.3.0 beta, using sample chats. The regular version has a different layout, and features marked **Beta** aren't in it yet.*
+*Screenshots use sample chats.*
 
 ## What it can do
 
@@ -50,11 +50,11 @@ Download a model inside Duet and chat with it at no cost per message. It can sea
 
 ### Watch them work
 
-Each model has its own colour and a live lane that moves while it works. **Beta:** put the lanes down the side or across the top, or combine them into one braid.
+Each model has its own colour and a live lane that moves while it works. Put the lanes down the side or across the top, or combine them into one braid.
 
 ![Four models woven into one braid across the top of the window](images/lanes.png)
 
-### Put agents to work (Beta)
+### Put agents to work
 
 Big job? A model can split it up and hand the parts to agents, even on other models. Station shows who started each agent, what it's doing right now and a running log. You can switch off web, files or commands for the agents Duet runs.
 
@@ -64,7 +64,7 @@ Here, Claude is planning a vegetable garden with one agent on Gemini and another
 
 *To let Claude do this, turn on **Cloud models start agents through Duet** in **Matrix → Agent behaviour**. Two agents run at once; any others wait their turn.*
 
-### Take it with you (Beta)
+### Take it with you
 
 Use Duet from your phone while your PC does the work. Your chats, debates and artifacts are all there, over your home Wi-Fi or Tailscale. Use your phone's browser or the Android app.
 
@@ -115,22 +115,21 @@ Open a new PowerShell window after installing one of these, so Windows can find 
 
 Duet keeps itself up to date. You can turn that off in **Settings → Updates**.
 
-## Try the beta
+## New in 0.3.0
 
-The beta gets new features first and may have more bugs. To join, turn on **Settings → Updates → Get beta updates**. If you turn it off again, you keep your beta until the next regular version.
-
-New in the 0.3.0 beta:
-
-- **[Duet on your phone](#take-it-with-you-beta)**, in the browser or the Android app
+- **[Duet on your phone](#take-it-with-you)**, in the browser or the Android app
 - **Clearer debates:** answers side by side, a tag for who agrees or changed their mind, and an early finish when everyone agrees
-- **[Station](#put-agents-to-work-beta)**, for watching models and the agents they start
+- **[Station](#put-agents-to-work)**, for watching models and the agents they start
 - **Continue:** pick up a reply that was cut off, or have it carry on when a usage limit resets
 - **A model for each chat:** choose which Claude, Gemini or ChatGPT model answers
 - **Read aloud**, your own colour for each model, and a Status page for everything Duet runs
-- **Strata:** a new engine for local models that Duet can install for you
-- **GitHub Copilot:** included, but not yet tested with a live plan
+- **Strata:** a new engine for local models that Duet can install for you. It replaces Ollama: if your model came from there, Duet helps you pick a new one
 
 Every version's changes are on the [releases page](https://github.com/elevated1204/duet-releases/releases).
+
+### Try new features early
+
+Beta versions get new features first and may have more bugs. To join, turn on **Settings → Updates → Get beta updates**. It also shows GitHub Copilot, which hasn't been tested with a live plan yet. If you turn it off again, you keep your beta until the next regular version.
 
 ## Privacy and safety
 
