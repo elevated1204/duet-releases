@@ -125,6 +125,8 @@ Duet keeps itself up to date. You can turn that off in **Settings → Updates**.
 - **Read aloud**, your own colour for each model, and a Status page for everything Duet runs
 - **Strata:** a new engine for local models that Duet can install for you. It replaces Ollama: if your model came from there, Duet helps you pick a new one
 
+**0.3.2** fixes Edit, which could do nothing on the chat you had open after something changed on another screen.
+
 **0.3.1** fixes one bug: opening Duet while it was already open closed it. Now the open window comes forward.
 
 Every version's changes are on the [releases page](https://github.com/elevated1204/duet-releases/releases).
@@ -139,6 +141,7 @@ Beta versions get new features first and may have more bugs. To join, turn on **
 - **Branch a chat:** try another direction without losing the first one. **Branch**, under any finished reply, starts a new chat with everything up to that reply. The original stays as it was.
 - **Chat groups:** sort your chats into groups you name yourself. The rest are listed by date, and pinned chats stay on top. Right-click a chat to move it to a group, or drag it there. On your phone, use the **⋯** button.
 - **A shorter main bar:** the panels you open less often are under **More**. Pin the ones you want to keep on the bar.
+- **On your phone:** tap a suggested message to use it, and put an artifact on your home screen with its own icon. The icon needs version 1.14 of the Android app.
 - **Going back from a bad update:** if a new version can't start twice in a row, Duet offers the version before it. You can also go back yourself in **Settings → Updates**. Your chats and settings stay.
 - **GitHub Copilot** as an extra model. It hasn't been tested with a live plan yet.
 
