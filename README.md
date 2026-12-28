@@ -125,6 +125,8 @@ Duet keeps itself up to date. You can turn that off in **Settings → Updates**.
 - **Read aloud**, your own colour for each model, and a Status page for everything Duet runs
 - **Strata:** a new engine for local models that Duet can install for you. It replaces Ollama: if your model came from there, Duet helps you pick a new one
 
+**0.3.3** fixes long chats that could stop with "Prompt is too long". Models are now sent only the memories that changed, so chats fill up much more slowly, and a chat that does get too full is retried by itself.
+
 **0.3.2** fixes Edit, which could do nothing on the chat you had open after something changed on another screen.
 
 **0.3.1** fixes one bug: opening Duet while it was already open closed it. Now the open window comes forward.
