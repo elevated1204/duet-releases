@@ -146,6 +146,7 @@ Beta versions get new features first and may have more bugs. To join, turn on **
 - **A shorter main bar:** the panels you open less often are under **More**. Pin the ones you want to keep on the bar.
 - **On your phone:** tap a suggested message to use it, and put an artifact on your home screen with its own icon. The icon needs version 1.14 of the Android app.
 - **Easier to answer and set up:** questions from a model are one plain sentence, and Alt+Y or Alt+N answers them. Settings are saved as you change them.
+- **Easier to read:** the small grey text is brighter, the Allow button is bright green, and **Settings → Appearance** has a wider chat for big windows.
 - **Going back from a bad update:** if a new version can't start twice in a row, Duet offers the version before it. You can also go back yourself in **Settings → Updates**. Your chats and settings stay.
 - **GitHub Copilot** as an extra model. It hasn't been tested with a live plan yet.
 
