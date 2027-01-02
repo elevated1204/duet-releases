@@ -8,7 +8,7 @@
 <a href="https://github.com/elevated1204/duet-releases/releases/latest"><b>Download for Windows</b></a> ·
 <a href="#install">Install</a> ·
 <a href="#what-it-can-do">What it can do</a> ·
-<a href="#new-in-030">New in 0.3.0</a> ·
+<a href="#new-in-040">New in 0.4.0</a> ·
 <a href="https://github.com/elevated1204/duet-releases/issues">Report a bug</a>
 </p>
 
@@ -95,6 +95,8 @@ To set it up, go to **Settings → Phone**, turn on **Use Duet from my phone** a
 
 **2. Run it.** Windows may say "Windows protected your PC", because the installer isn't code-signed yet. If you downloaded it from this page, choose **More info**, then **Run anyway**. It installs for your account only and doesn't need administrator rights.
 
+**If Windows blocks it and there's no Run anyway:** that is Smart App Control, a Windows 11 protection that is on for some PCs. It blocks apps that aren't code-signed and that Microsoft doesn't recognise yet, and Duet's installer isn't signed. It isn't a fault in your download. Windows has no way to allow a single app, so Duet can't be installed while Smart App Control is on, and if it is turned on later it may stop Duet or its updates. To see whether it's on, open **Windows Security → App & browser control**. It protects the whole PC, so don't turn it off just for Duet without reading [what Microsoft says about it](https://support.microsoft.com/en-us/windows/smart-app-control-frequently-asked-questions-285ea03d-fa88-4d56-882e-6698afdb7003) first.
+
 **3. Set up the models you want.** Run these in PowerShell. You only need the ones you'll use.
 
 | Model | Install | Sign in | Account |
@@ -115,40 +117,26 @@ Open a new PowerShell window after installing one of these, so Windows can find 
 
 Duet keeps itself up to date. You can turn that off in **Settings → Updates**.
 
-## New in 0.3.0
+## New in 0.4.0
 
-- **[Duet on your phone](#take-it-with-you)**, in the browser or the Android app
-- **Clearer debates:** answers side by side, a tag for who agrees or changed their mind, and an early finish when everyone agrees
-- **[Station](#put-agents-to-work)**, for watching models and the agents they start
-- **Continue:** pick up a reply that was cut off, or have it carry on when a usage limit resets
-- **A model for each chat:** choose which Claude, Gemini or ChatGPT model answers
-- **Read aloud**, your own colour for each model, and a Status page for everything Duet runs
-- **Strata:** a new engine for local models that Duet can install for you. It replaces Ollama: if your model came from there, Duet helps you pick a new one
-
-**0.3.3** fixes long chats that could stop with "Prompt is too long". Models are now sent only the memories that changed, so chats fill up much more slowly, and a chat that does get too full is retried by itself.
-
-**0.3.2** fixes Edit, which could do nothing on the chat you had open after something changed on another screen.
-
-**0.3.1** fixes one bug: opening Duet while it was already open closed it. Now the open window comes forward.
+- **Auto:** Duet decides who answers. One model reads your message first and answers simple questions alone. For a bigger decision it starts a debate, and it splits a large job between several models. A line under your message says what it chose, and you can overrule it. Turn it on with the **Auto** key beside the models, or press Ctrl+Shift+D.
+- **Branch a chat:** try another direction without losing the first one. **Branch**, under any finished reply, starts a new chat with everything up to that reply. The original stays as it was.
+- **Chat groups:** sort your chats into groups you name yourself. The rest are listed by date, and pinned chats stay on top. Right-click a chat to move it to a group, or drag it there. On your phone, use the **⋯** button.
+- **Look at your screen:** ask Claude, Gemini, ChatGPT, Grok or a local model that reads pictures about something on your screen, and it can take a picture of a window or a whole monitor. Duet shows you the picture and asks before a model gets it, unless you've given the models full access. An allowed picture goes to that model's company, like a file you attach. Gemini's own app also keeps a copy on your PC. With a local model, the picture stays on your PC; it needs llama.cpp with a vision file, or a Strata preset with pictures on. You can turn this off in **Settings → Models**.
+- **Plans should last longer:** long chats are summarised at about 200,000 tokens, and models start with your most used memories in full and the rest as a short list. You can change both.
+- **Pictures in artifacts:** an artifact can show picture files from your PC.
+- **A shorter main bar:** the panels you open less often are under **More**. Pin the ones you want to keep on the bar.
+- **On your phone:** tap a suggested message to use it, and put an artifact on your home screen with its own icon. The icon needs version 1.14 or newer of the Android app.
+- **Easier to answer and set up:** questions from a model are one plain sentence, and Alt+Y or Alt+N answers them. Settings are saved as you change them.
+- **Easier to read:** the small grey text is brighter, the Allow button is bright green, and **Settings → Appearance** has a wider chat for big windows.
+- **Going back from a bad update:** if a new version can't start twice in a row, Duet offers the version before it. You can also go back yourself in **Settings → Updates**. Your chats and settings stay.
+- **GitHub Copilot** as an extra model. It hasn't been tested with a live plan yet.
 
 Every version's changes are on the [releases page](https://github.com/elevated1204/duet-releases/releases).
 
 ### Try new features early
 
-Beta versions get new features first and may have more bugs. To join, turn on **Settings → Updates → Get beta updates**. If you turn it off again, you keep your beta until the next regular version.
-
-**In the 0.4.0 beta now:**
-
-- **Auto:** Duet decides who answers. One model reads your message first and answers simple questions alone. For a bigger decision it starts a debate, and it splits a large job between several models. A line under your message says what it chose, and you can overrule it. Turn it on with the **Auto** key beside the models, or press Ctrl+Shift+D.
-- **Branch a chat:** try another direction without losing the first one. **Branch**, under any finished reply, starts a new chat with everything up to that reply. The original stays as it was.
-- **Chat groups:** sort your chats into groups you name yourself. The rest are listed by date, and pinned chats stay on top. Right-click a chat to move it to a group, or drag it there. On your phone, use the **⋯** button.
-- **Look at your screen:** ask Claude, Gemini, ChatGPT, Grok or a local model that reads pictures about something on your screen, and it can take a picture of a window or a whole monitor. Duet shows you the picture and asks before a model gets it, unless you've given the models full access. An allowed picture goes to that model's company, like a file you attach. Gemini's own app also keeps a copy on your PC. With a local model, the picture stays on your PC. Local models need llama.cpp with a vision file, or a Strata preset with pictures on. You can turn it off in **Settings → Models**. It hasn't been tested with ChatGPT yet.
-- **A shorter main bar:** the panels you open less often are under **More**. Pin the ones you want to keep on the bar.
-- **On your phone:** tap a suggested message to use it, and put an artifact on your home screen with its own icon. The icon needs version 1.14 of the Android app.
-- **Easier to answer and set up:** questions from a model are one plain sentence, and Alt+Y or Alt+N answers them. Settings are saved as you change them.
-- **Easier to read:** the small grey text is brighter, the Allow button is bright green, and **Settings → Appearance** has a wider chat for big windows.
-- **Going back from a bad update:** if a new version can't start twice in a row, Duet offers the version before it. You can also go back yourself in **Settings → Updates**. Your chats and settings stay.
-- **GitHub Copilot** as an extra model. It hasn't been tested with a live plan yet.
+Beta versions get new features first and may have more bugs. To join, turn on **Settings → Updates → Get beta updates**. If you turn it off again, you keep your beta until the next regular version. There is no beta right now: everything from the last ones is in 0.4.0.
 
 ## Privacy and safety
 
@@ -162,6 +150,7 @@ Beta versions get new features first and may have more bugs. To join, turn on **
 
 | Problem | Try this |
 |---|---|
+| Windows blocks the installer and there is no **Run anyway** | That is Smart App Control. See [Install](#install). |
 | A model shows as not found | Open a new PowerShell window and run its sign-in command from the table above. Then restart Duet. |
 | A model stopped answering | It may have reached its plan's limit. The bottom of the sidebar shows your usage. |
 | The local model is slow, or won't load | Try a smaller model. It may not fit in your graphics card's memory. |
